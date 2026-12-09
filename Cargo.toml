@@ -50,7 +50,7 @@ oxibonsai-testkit = { path = "crates/oxibonsai-testkit" }
 # ── COOLJAPAN Ecosystem (Pure Rust Policy) ──
 # deps-14: scirs2-linalg, scirs2-neural and oxifft were declared here but never
 # consumed by any workspace member; removed rather than kept as unused surface.
-scirs2-core = { version = "0.6.5", default-features = false }
+scirs2-core = { version = "0.6.6", default-features = false }
 oxiarc-deflate = "0.4.2"
 
 # ── Image decoding (Bonsai 2 vision input) ──
